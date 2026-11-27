@@ -1,7 +1,5 @@
 # Selenium WebDriver con Java y Cucumber — starter
 
-Este repositorio deja lista la infraestructura del curso. No contiene el framework ni la solución de los ejercicios: los vas a construir durante las clases.
-
 ## Prerrequisitos
 
 - JDK 21 (comprobá que `JAVA_HOME` apunte a ese JDK).
@@ -57,5 +55,3 @@ gradlew.bat test
 ## Qué está preparado y qué vas a construir
 
 El starter ya incluye Java Toolchain 21, Gradle Wrapper, Selenium, Cucumber integrado con TestNG, descubrimiento de tests y el diagnóstico `doctor`.
-
-Durante el curso vas a crear los feature files, escenarios, step definitions, hooks, Page Objects y el resto del framework. Nada de eso viene resuelto acá.
