@@ -1,4 +1,4 @@
-# Selenium WebDriver con Java y Cucumber — starter
+# Selenium WebDriver con Java y Cucumber
 
 ## Prerrequisitos
 
@@ -49,4 +49,3 @@ gradlew.bat test
 - **`Permission denied` al usar `gradlew`:** ejecutá `chmod +x gradlew`.
 - **Chrome no está instalado:** instalalo y repetí `./gradlew test`.
 - **Selenium Manager no puede resolver ChromeDriver:** revisá la conexión, proxy o firewall; luego repetí el test. No descargues ni configures ChromeDriver manualmente.
-- 
