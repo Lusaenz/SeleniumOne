@@ -11,9 +11,7 @@ No hace falta instalar Gradle globalmente: el repositorio incluye Gradle Wrapper
 
 ## Crear y clonar tu repositorio
 
-1. En GitHub, pulsá **Use this template** y luego **Create a new repository**.
-2. Elegí el nombre y la visibilidad. **No selecciones “Include all branches”.**
-3. Copiá la URL de tu repositorio y clonalo:
+1. Copiá la URL de tu repositorio y clonalo:
 
 ```bash
 git clone URL_DE_TU_REPOSITORIO
@@ -51,7 +49,4 @@ gradlew.bat test
 - **`Permission denied` al usar `gradlew`:** ejecutá `chmod +x gradlew`.
 - **Chrome no está instalado:** instalalo y repetí `./gradlew test`.
 - **Selenium Manager no puede resolver ChromeDriver:** revisá la conexión, proxy o firewall; luego repetí el test. No descargues ni configures ChromeDriver manualmente.
-
-## Qué está preparado y qué vas a construir
-
-El starter ya incluye Java Toolchain 21, Gradle Wrapper, Selenium, Cucumber integrado con TestNG, descubrimiento de tests y el diagnóstico `doctor`.
+- 
